@@ -20,8 +20,8 @@ class MainActivity : AppCompatActivity() {
         }
 
         btnLaboratorio2.setOnClickListener {
-            //val intent = Intent(this, Laboratorio2Activity::class.java)
-            //startActivity(intent)
+            val intent = Intent(this, Lab2Activity::class.java)
+            startActivity(intent)
         }
     }
 }

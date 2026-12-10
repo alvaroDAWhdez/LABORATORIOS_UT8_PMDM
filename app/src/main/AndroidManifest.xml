@@ -25,6 +25,10 @@
             android:name=".Lab1Activity"
             android:exported="false"/>
 
+        <activity
+            android:name=".Lab2Activity"
+            android:exported="false"/>
+
     </application>
 
 </manifest>
